@@ -1,0 +1,54 @@
+{
+  "total_records": 423,
+  "total_with_story_url": 423,
+  "total_story_filled_before": 377,
+  "total_story_filled_after": 386,
+  "backfill_success_count": 7,
+  "backfill_failed_count": 29,
+  "resolved_by_fallback_count": 7,
+  "playwright_success_count": 0,
+  "alternate_source_success_count": 0,
+  "final_success_rate_percent": 91.25,
+  "sample_failed_urls": [
+    {
+      "story_url": "https://samaggi-phala.or.id/tipitaka/kisah-mahakassapa-thera-2/",
+      "story_error_message": "Playwright not installed"
+    },
+    {
+      "story_url": "https://samaggi-phala.or.id/tipitaka/kisah-lima-ratus-bhikkhu-3/",
+      "story_error_message": "Playwright not installed"
+    },
+    {
+      "story_url": "https://samaggi-phala.or.id/tipitaka/kisah-mahakassapa-thera-3/",
+      "story_error_message": "Playwright not installed"
+    },
+    {
+      "story_url": "https://samaggi-phala.or.id/tipitaka/kisah-sariputta-thera-2/",
+      "story_error_message": "Playwright not installed"
+    },
+    {
+      "story_url": "https://samaggi-phala.or.id/tipitaka/kisah-tissa-thera-3/",
+      "story_error_message": "Playwright not installed"
+    },
+    {
+      "story_url": "https://samaggi-phala.or.id/tipitaka/kisah-seorang-brahmana-2/",
+      "story_error_message": "Playwright not installed"
+    },
+    {
+      "story_url": "https://samaggi-phala.or.id/tipitaka/kisah-seorang-brahmana-3/",
+      "story_error_message": "Playwright not installed"
+    },
+    {
+      "story_url": "https://samaggi-phala.or.id/tipitaka/kisah-tissa-thera-4/",
+      "story_error_message": "Playwright not installed"
+    },
+    {
+      "story_url": "https://samaggi-phala.or.id/tipitaka/kisah-kelompok-enam-bhikkhu-3/",
+      "story_error_message": "Playwright not installed"
+    },
+    {
+      "story_url": "https://samaggi-phala.or.id/tipitaka/kisah-beberapa-bhikkhu-2/",
+      "story_error_message": "Playwright not installed"
+    }
+  ]
+}

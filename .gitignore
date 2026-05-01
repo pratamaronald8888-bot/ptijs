@@ -1,0 +1,49 @@
+# ========================
+# PRIVATE & SENSITIVE DATA
+# ========================
+backend/private/**
+backend/public/uploads/**
+backups/**
+
+!backend/private/.gitkeep
+!backend/private/donation-proofs/.gitkeep
+!backend/public/uploads/.gitkeep
+!backend/public/uploads/announcements/.gitkeep
+!backend/public/uploads/donation-proofs/.gitkeep
+!backend/public/uploads/events/.gitkeep
+!backend/public/uploads/gallery/.gitkeep
+!backend/public/uploads/profile-pictures/.gitkeep
+!backups/.gitkeep
+
+# ========================
+# ENV (PENTING BANGET)
+# ========================
+.env
+.env.*
+backend/.env*
+frontend/.env*
+
+# ========================
+# NODE & BUILD
+# ========================
+node_modules/
+dist/
+build/
+frontend/dist/
+
+# ========================
+# LOGS
+# ========================
+*.log
+*.jsonl
+
+# ========================
+# OS / SYSTEM FILES
+# ========================
+.DS_Store
+
+# ========================
+# OPTIONAL CLEANUP
+# ========================
+uploads/
+backend/uploads/
